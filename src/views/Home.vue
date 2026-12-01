@@ -67,11 +67,7 @@
     <div class="left">
       <p class="status detail">
         <font-awesome-icon id="status-icon" :icon="['fas', 'circle']" />
-        Open to work
-      </p>
-      <p class="status detail">
-        <font-awesome-icon id="status-icon" :icon="['fas', 'circle']" />
-        Available for Freelance & Consulting
+        Software Engineer at Nearform
       </p>
     </div>
 
@@ -101,17 +97,8 @@
           [`cta-${store.state.theme}`]: store.state.theme,
         }"
       >
-        <a
-          v-if="calendlyUrl"
-          class="button cta-link"
-          :href="calendlyUrl"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Book a call
-        </a>
         <router-link class="button cta-link" to="/contact">
-          Submit Inquiry
+          Get in touch
         </router-link>
       </div>
     </div>
@@ -127,8 +114,6 @@ const store = useStore();
 const services = ["Software Engineering", "Design", "Consulting"];
 const activeService = ref(0);
 let serviceTimer;
-
-const calendlyUrl = "https://calendly.com/ttobin-dev";
 
 const toggle = () => store.commit("toggleTheme");
 

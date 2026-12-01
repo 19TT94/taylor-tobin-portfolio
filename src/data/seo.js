@@ -29,8 +29,12 @@ export const PERSON_SCHEMA = {
     "https://www.linkedin.com/in/taylor-tobin/",
     "https://github.com/19TT94",
     "https://www.instagram.com/19tt94/",
-    "https://calendly.com/ttobin-dev",
   ],
+  worksFor: {
+    "@type": "Organization",
+    name: "Nearform",
+    url: "https://nearform.com",
+  },
 };
 
 export const WEBSITE_SCHEMA = {
@@ -50,7 +54,7 @@ export const ROUTE_SEO = {
   home: {
     title: "Taylor Tobin | Software Engineer & Developer",
     description:
-      "Taylor Tobin — software engineer, designer, and consultant based in Grover Beach, CA. Open to freelance and contract work.",
+      "Taylor Tobin — software engineer and designer based in Grover Beach, CA. Currently a software engineer at Nearform.",
   },
   featured: {
     title: "Featured Projects | Taylor Tobin",
@@ -70,12 +74,12 @@ export const ROUTE_SEO = {
   about: {
     title: "About Taylor Tobin | Software Engineer",
     description:
-      "Taylor Tobin is a senior full-stack software engineer based in Grover Beach, CA. Currently consulting and open to contract work. Previously at Ambry Genetics and founding engineer of Hero Builder.",
+      "Taylor Tobin is a senior full-stack software engineer based in Grover Beach, CA. Currently a software engineer at Nearform. Previously at Ambry Genetics and founding engineer of Hero Builder.",
   },
   contact: {
     title: "Contact Taylor Tobin | Software Engineer",
     description:
-      "Get in touch with Taylor Tobin for freelance, contract, and consulting work. UI/UX, web, mobile, and database development.",
+      "Get in touch with Taylor Tobin, software engineer at Nearform. UI/UX, web, mobile, and database development.",
   },
   card: {
     title: "Taylor Tobin | Digital Business Card",

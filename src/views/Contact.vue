@@ -8,11 +8,12 @@
       }"
     >
       <div class="info">
-        <h2>What I can do for you</h2>
+        <h2>Get in touch</h2>
         <h3 class="subtitle">
           I'm a Software Engineer with an interest in great visual design and
-          quality responsive user experiences. Available for contract work —
-          reach out to discuss your project. Cheers!
+          quality responsive user experiences. I'm currently working full-time
+          at Nearform and not taking on outside work, but I'm always happy to
+          connect. Cheers!
         </h3>
         <ul
           class="services"
@@ -24,25 +25,6 @@
           <li>Database</li>
         </ul>
 
-        <dl
-          class="hire-details"
-          :class="{ [`hire-details-${store.state.theme}`]: store.state.theme }"
-        >
-          <div class="hire-item">
-            <dt>Engagement types</dt>
-            <dd>
-              Fixed-scope project, monthly retainer, short audit, fractional
-              lead dev
-            </dd>
-          </div>
-          <div class="hire-item">
-            <dt>To get started</dt>
-            <dd>
-              Discovery call, project brief, codebase or repo access (as
-              needed), and a stakeholder or decision-maker
-            </dd>
-          </div>
-        </dl>
       </div>
     </section>
 
@@ -230,56 +212,6 @@ onMounted(() => {
         }
       }
 
-      .hire-details {
-        display: none;
-        text-align: left;
-        font-size: 0.75rem;
-        line-height: 1.4;
-
-        @media #{$medium} {
-          display: block;
-          text-align: center;
-        }
-
-        &-light {
-          dt {
-            color: $black;
-          }
-
-          dd {
-            color: rgba($black, 0.85);
-          }
-        }
-
-        &-dark {
-          dt {
-            color: $gold;
-          }
-
-          dd {
-            color: rgba($white, 0.85);
-          }
-        }
-
-        .hire-item {
-          margin-bottom: calc($pad * 0.75);
-
-          &:last-child {
-            margin-bottom: 0;
-          }
-        }
-
-        dt {
-          font-family: $title-font;
-          font-weight: 600;
-          font-size: 0.75rem;
-          margin-bottom: 0.15rem;
-        }
-
-        dd {
-          margin: 0;
-        }
-      }
     }
   }
 
