@@ -13,7 +13,7 @@
         <header class="intro">
           <h1>Taylor Tobin</h1>
           <p class="role">Software Engineer</p>
-          <p class="tagline">Open to work · Full-stack &amp; AI</p>
+          <p class="tagline">Full-stack &amp; AI · Nearform</p>
         </header>
 
         <ul class="contact-details">
@@ -83,15 +83,6 @@
             View portfolio
           </router-link>
 
-          <a
-            class="button action"
-            :href="calendlyUrl"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Book a call
-          </a>
-
           <!-- Client inquiry form — not ideal for a quick conference share link
           <router-link class="button action" to="/contact">
             Submit proposal
@@ -105,8 +96,6 @@
 
 <script setup>
 import Resume from "@/assets/documents/TTResume2026.pdf";
-
-const calendlyUrl = "https://calendly.com/ttobin-dev";
 </script>
 
 <style scoped lang="scss">

@@ -9,18 +9,17 @@
         <h1 class="about-title">About Taylor Tobin</h1>
         <p class="status">
           <font-awesome-icon class="status-icon" :icon="['fas', 'circle']" />
-          Open to work · Consulting &amp; contract
+          Software Engineer at Nearform
         </p>
         <p class="lede">
           Senior full-stack software engineer based in Grover Beach, California.
-          I'm currently consulting and taking on contract work while looking for
-          my next full-time role.
+          I'm currently working full-time as a software engineer at Nearform.
         </p>
       </header>
 
       <div class="about-content">
         <section class="about-section">
-          <h2 class="section-title">Recent Work</h2>
+          <h2 class="section-title">Previously</h2>
           <div class="experience-card">
             <div class="experience-meta">
               <span class="experience-role">Software Engineer</span>
@@ -71,9 +70,6 @@
       </div>
 
       <footer class="about-footer">
-        <p class="availability">
-          Open to contract, consulting, and full-time opportunities.
-        </p>
         <ul class="actions">
           <li>
             <router-link
@@ -92,17 +88,6 @@
               download="Taylor-Tobin-Resume.pdf"
             >
               Resume
-            </a>
-          </li>
-          <li>
-            <a
-              class="button action"
-              :class="{ [`action-${store.state.theme}`]: store.state.theme }"
-              :href="calendlyUrl"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Book a call
             </a>
           </li>
         </ul>
@@ -137,7 +122,6 @@ import { useStore } from "vuex";
 import resumeUrl from "@/assets/documents/TTResume2026.pdf";
 
 const store = useStore();
-const calendlyUrl = "https://calendly.com/ttobin-dev";
 </script>
 
 <style scoped lang="scss">
@@ -168,8 +152,7 @@ const calendlyUrl = "https://calendly.com/ttobin-dev";
     }
 
     .about-content p,
-    .lede,
-    .availability {
+    .lede {
       color: rgba($black, 0.85);
     }
 
@@ -338,12 +321,6 @@ const calendlyUrl = "https://calendly.com/ttobin-dev";
   padding-top: 1rem;
   border-top: 1px solid rgba($white, 0.12);
   text-align: center;
-
-  .availability {
-    margin: 0 0 1.25rem;
-    font-size: 0.9rem;
-    color: rgba($white, 0.8);
-  }
 
   .actions {
     display: flex;
